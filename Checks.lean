@@ -1,0 +1,36 @@
+import QuantumPainleve
+
+#print axioms QuantumPainleve.hamiltonian_comm_q
+#print axioms QuantumPainleve.hamiltonian_comm_p
+#print axioms QuantumPainleve.hamilton_equations
+#print axioms QuantumPainleve.hamiltonian_derivatives
+#print axioms QuantumPainleve.energy_from_generators
+#print axioms QuantumPainleve.precursor_from_generators
+#print axioms QuantumPainleve.reconstruct_commutators
+#print axioms QuantumPainleve.recover_canonical
+#print axioms QuantumPainleve.residual_identity
+#print axioms QuantumPainleve.conserved_energy
+#print axioms QuantumPainleve.normalize_plus
+#print axioms QuantumPainleve.normalize_minus
+#print axioms QuantumPainleve.hirota_one
+#print axioms QuantumPainleve.hirota_three
+#print axioms QuantumPainleve.hirota_four
+#print axioms QuantumPainleve.sandwich_zero
+#print axioms QuantumPainleve.residual_comm_a
+#print axioms QuantumPainleve.printed_cubic_difference
+#print axioms QuantumPainleve.hirota_three_scaled
+#print axioms QuantumPainleve.hirota_four_reduced
+#print axioms QuantumPainleve.hamiltonian_to_tau
+#print axioms QuantumPainleve.tau_to_precursor
+#print axioms QuantumPainleve.reconstruct_tau_relation
+#print axioms QuantumPainleve.hamiltonian_chain_rule
+#print axioms QuantumPainleve.hamiltonian_chain_rule_canonical
+#print axioms QuantumPainleve.energy_zero_to_hamiltonian
+#print axioms QuantumPainleve.constant_comm_derivative
+
+#print axioms QuantumPainleve.tau_to_normalized_hamiltonian
+#print axioms QuantumPainleve.same_left_tau_shift_forces_zero
+#print axioms QuantumPainleve.WeylExample.canonical
+#print axioms QuantumPainleve.WeylExample.local_precursor
+#print axioms QuantumPainleve.WeylExample.printed_difference_on_one
+#print axioms QuantumPainleve.WeylExample.printed_difference_nonzero
